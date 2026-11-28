@@ -162,7 +162,6 @@ code {
 .store-button:hover { text-decoration: none; opacity: 0.9; }
 
 /* ── 앱별 소개 페이지 맨 아래 「같이 만든 다른 앱」(2026-11-29). 첫 화면의 작은 카드(.mini)와 같은 꼴 */
-.others-lead { color: var(--on-surface-variant); margin: -4px 0 14px; }
 .others { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .others-all { margin: 14px 0 0; font-size: 14px; }
 .mini { display: flex; align-items: center; gap: 12px; min-width: 0; background: var(--row, #f7f8fa); border-radius: 16px; padding: 14px; color: inherit; }
